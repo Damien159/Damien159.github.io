@@ -131,15 +131,14 @@ textarea:focus-visible {
   outline-offset: 3px;
   border-radius: var(--radius-sm);
 }
-a[href="#home"] {
+header > a {
   display: flex;
   align-items: center;
-  height: 70px;
 }
 
-a[href="#home"] img {
-  width: 100px;
-  height: 100px;
+header > a img {
+  width: 56px;
+  height: 56px;
   object-fit: contain;
 }
 a,
@@ -245,8 +244,8 @@ header {
   }
 
   .nav-panel {
-    position: fixed;
-    top: 70px;
+    position: absolute;
+    top: calc(100% + 0.5rem);
     left: 1rem;
     right: 1rem;
     flex-direction: column;
@@ -262,13 +261,15 @@ header {
     opacity: 0;
     transform: translateY(-12px);
     pointer-events: none;
-    transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+    visibility: hidden;
+    transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), visibility 0.25s;
   }
 
   .nav-panel.nav-open {
     opacity: 1;
     transform: translateY(0);
     pointer-events: auto;
+    visibility: visible;
   }
 
   .nav-panel nav {
@@ -394,7 +395,7 @@ header nav a:hover::after {
 }
 
 .main-content h1 {
-  font-size: clamp(4rem, 8vw, 5.5rem);
+  font-size: clamp(3rem, 5.5vw, 5.5rem);
   line-height: 1.1;
   margin-bottom: 0.8rem;
 
@@ -464,8 +465,8 @@ header nav a:hover::after {
 .main-image {
     position: relative;
     z-index: 1;
-    width: 600px;
-    height: 700px;
+    width: min(600px, 42vw);
+    aspect-ratio: 6 / 7;
 
     flex-shrink: 0;
 
@@ -893,12 +894,6 @@ header nav a:hover::after {
   display: flex;
   gap: 0.5rem;
 
-  opacity: 0;
-  transform: translateY(-8px);
-  transition:
-    opacity 0.25s ease,
-    transform 0.25s ease;
-
   z-index: 5;
 }
 
@@ -962,12 +957,6 @@ header nav a:hover::after {
 @media (min-width: 700px) {
   .project-container {
     grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 1100px) {
-  .project-container {
-    grid-template-columns: repeat(3, 1fr);
   }
 }
 
