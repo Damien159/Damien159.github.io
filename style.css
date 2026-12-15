@@ -1612,3 +1612,23 @@ html {
   font-size: 0.92rem;
   color: var(--text-muted);
 }
+
+.skills-more {
+  display: grid;
+  gap: var(--gap-sm);
+  margin-top: var(--gap-lg);
+  padding: var(--gap-md);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.skills-more h3 {
+  font-size: 1rem;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
