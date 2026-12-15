@@ -1574,12 +1574,6 @@ html {
   display: block;
 }
 
-.tag-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
 .form-note {
   font-size: 0.8rem;
 }
