@@ -898,6 +898,36 @@ header nav a:hover::after {
   background: var(--gradient);
 }
 
+.progress.html,
+.progress.csharp,
+.progress.vs {
+  width: 90%;
+}
+
+.progress.css,
+.progress.javascript,
+.progress.blazor,
+.progress.aspnet,
+.progress.dotnet,
+.progress.php,
+.progress.laravel,
+.progress.sqlserver,
+.progress.mysql,
+.progress.github,
+.progress.restapi {
+  width: 75%;
+}
+
+.progress.tailwind,
+.progress.figma,
+.progress.npm {
+  width: 55%;
+}
+
+.progress.docker {
+  width: 40%;
+}
+
 /* ---------- 8. Projekte (#projects) ---------- */
 .project-container {
   display: grid;
