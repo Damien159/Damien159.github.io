@@ -1600,3 +1600,15 @@ html {
   margin-bottom: var(--gap-sm);
 }
 
+.timeline-list {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0 0 0.9rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+
+.timeline-list li {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
