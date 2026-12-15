@@ -851,6 +851,40 @@ header nav a:hover::after {
   margin-bottom: 0;
 }
 
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  gap: 1rem;
+}
+
+.skill-header > div {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.skill-header img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.skill-header p {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.skill-header span {
+  color: var(--text-faint);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
 /* ---------- 8. Projekte (#projects) ---------- */
 .project-container {
   display: grid;
