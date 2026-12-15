@@ -843,6 +843,14 @@ header nav a:hover::after {
   }
 }
 
+.skill {
+  margin-bottom: 1.1rem;
+}
+
+.skill:last-child {
+  margin-bottom: 0;
+}
+
 /* ---------- 8. Projekte (#projects) ---------- */
 .project-container {
   display: grid;
