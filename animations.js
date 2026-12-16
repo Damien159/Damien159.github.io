@@ -8,11 +8,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const closeMenu = () => {
     panel.classList.remove("nav-open");
     toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Menü öffnen");
   };
 
   toggle.addEventListener("click", () => {
     const isOpen = panel.classList.toggle("nav-open");
     toggle.setAttribute("aria-expanded", String(isOpen));
+    toggle.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
   });
 
   panel.querySelectorAll("a").forEach((link) => {
