@@ -141,6 +141,14 @@
           <div class="project-content">
             <h3>Schachplattform</h3>
             <p>Schach im Browser mit allen Regeln, Computergegner in drei Stärken, Benutzerkonten und gespeicherten Partien zum Nachspielen. Ein Lernprojekt, bei dem ich Claude als Hilfe genutzt habe.</p>
+            <dl class="case-study">
+              <dt>Problem</dt>
+              <dd>Schachregeln hängen eng zusammen. Eine Änderung an der Schach-Prüfung kann Rochade oder Matt kaputtmachen, ohne dass ich es sofort merke.</dd>
+              <dt>Entscheidung</dt>
+              <dd>Ich habe die Spiellogik getrennt von Blazor und Datenbank gebaut und mit xUnit-Tests abgesichert. Gespeicherte Partien spiele ich Zug für Zug nach, statt Stellungen zu speichern.</dd>
+              <dt>Ergebnis</dt>
+              <dd>Über 100 Unit-Tests prüfen Zugregeln, Sonderzüge, Spielende und Computergegner in wenigen Sekunden.</dd>
+            </dl>
             <div class="project-tags">
               <span class="tag">Blazor</span>
               <span class="tag">C#</span>
