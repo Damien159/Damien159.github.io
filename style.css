@@ -1679,3 +1679,43 @@ html {
   color: var(--text-muted);
   font-size: 0.88rem;
 }
+
+.ai-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-md);
+}
+
+.ai-list li {
+  padding: var(--gap-md);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.ai-list h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.ai-list p {
+  font-size: 0.92rem;
+}
+
+.ai-note {
+  max-width: 640px;
+  margin: var(--gap-md) auto 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.ai-note a {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+@media (min-width: 900px) {
+  .ai-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
