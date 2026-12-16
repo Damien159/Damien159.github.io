@@ -198,6 +198,14 @@
           <div class="project-content">
             <h3>BookForge</h3>
             <p>Demo-Buchshop mit Suche, Warenkorb, Merkliste, Checkout sowie hellem und dunklem Modus. Die Buchdaten kommen aus der Open-Library-API.</p>
+            <dl class="case-study">
+              <dt>Problem</dt>
+              <dd>Die Buchdaten kommen live aus der Open-Library-API und sollen den Shop nicht ausbremsen.</dd>
+              <dt>Entscheidung</dt>
+              <dd>Ich habe die Vanilla-JS-Version auf React mit Router und Context umgebaut. Seiten werden nachgeladen, Anfragen sind abbrechbar und Antworten kurz im sessionStorage gecacht.</dd>
+              <dt>Ergebnis</dt>
+              <dd>Der Shop lädt Inhalte beim Scrollen nach, bietet bei Ladefehlern einen Erneut-versuchen-Button und lässt sich per Tastatur und Screenreader bedienen.</dd>
+            </dl>
             <div class="project-tags">
               <span class="tag">React</span>
               <span class="tag">React Router</span>
