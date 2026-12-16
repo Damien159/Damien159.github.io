@@ -1719,3 +1719,13 @@ html {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+.hero-contact {
+  margin-top: -1.5rem;
+  font-size: 0.92rem;
+}
+
+.hero-contact a {
+  color: var(--text);
+  text-decoration: underline;
+}
