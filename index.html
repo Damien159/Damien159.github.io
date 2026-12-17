@@ -641,15 +641,15 @@
         <form class="contact-form" action="https://formspree.io/f/xqerknor" method="POST">
           <div class="form-group">
             <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Dein Name" autocomplete="name" required />
+            <input type="text" id="name" maxlength="100" name="name" placeholder="Dein Name" autocomplete="name" required />
           </div>
           <div class="form-group">
             <label for="email">E-Mail</label>
-            <input type="email" id="email" name="email" placeholder="deine@email.at" autocomplete="email" required />
+            <input type="email" id="email" maxlength="120" name="email" placeholder="deine@email.at" autocomplete="email" required />
           </div>
           <div class="form-group">
             <label for="message">Nachricht</label>
-            <textarea id="message" name="message" placeholder="Deine Nachricht..." required></textarea>
+            <textarea id="message" maxlength="2000" rows="6" name="message" placeholder="Deine Nachricht..." required></textarea>
           </div>
           <input type="text" name="_gotcha" style="display: none" tabindex="-1" autocomplete="off" />
           <button type="submit">Nachricht senden</button>
