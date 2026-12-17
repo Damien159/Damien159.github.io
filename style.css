@@ -1757,3 +1757,60 @@ header nav a.active {
 header nav a.active::after {
   width: 100%;
 }
+
+@media print {
+  header,
+  footer,
+  .skip-link,
+  .hero-buttons,
+  .hero-contact,
+  .contact-form,
+  .main-image,
+  .project-links {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  h1,
+  h2,
+  h3,
+  p,
+  li,
+  dt,
+  dd,
+  .timeline-org {
+    color: #000 !important;
+  }
+
+  .tag {
+    background: none;
+    border-color: #999;
+    color: #000;
+  }
+
+  .project-card,
+  .timeline-content,
+  .technology-card,
+  .ai-list li,
+  .skills-more,
+  .infocard,
+  .profile-card {
+    background: none;
+    border: 1px solid #ccc;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  section {
+    padding: 1rem 0;
+  }
+}
