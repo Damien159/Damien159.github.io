@@ -1745,3 +1745,7 @@ html {
 .skip-link:focus {
   top: 1rem;
 }
+
+:root {
+  color-scheme: dark;
+}
