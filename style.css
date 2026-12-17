@@ -1749,3 +1749,11 @@ html {
 :root {
   color-scheme: dark;
 }
+
+header nav a.active {
+  color: var(--text);
+}
+
+header nav a.active::after {
+  width: 100%;
+}
