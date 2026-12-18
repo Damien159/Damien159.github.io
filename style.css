@@ -1834,3 +1834,19 @@ html {
   background-clip: text;
   color: transparent;
 }
+
+/* Projektkarten gleich hoch */
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-tags {
+  margin-top: auto;
+}
