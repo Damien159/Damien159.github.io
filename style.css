@@ -1860,3 +1860,9 @@ html {
 .hero-buttons a:first-child:hover {
   box-shadow: 0 12px 34px rgba(124, 58, 237, 0.45);
 }
+
+/* Tag-Hover */
+.tag:hover {
+  background: rgba(139, 92, 246, 0.22);
+  border-color: rgba(139, 92, 246, 0.5);
+}
