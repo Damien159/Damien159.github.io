@@ -1814,3 +1814,9 @@ header nav a.active::after {
     padding: 1rem 0;
   }
 }
+
+/* Textauswahl in Akzentfarbe */
+::selection {
+  background: rgba(139, 92, 246, 0.35);
+  color: #fff;
+}
