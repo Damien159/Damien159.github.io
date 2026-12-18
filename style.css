@@ -1855,3 +1855,8 @@ html {
 .project-card:hover {
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
 }
+
+/* Button-Glow */
+.hero-buttons a:first-child:hover {
+  box-shadow: 0 12px 34px rgba(124, 58, 237, 0.45);
+}
