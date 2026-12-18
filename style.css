@@ -1887,3 +1887,15 @@ html {
   transform: translateY(-3px);
   border-color: var(--border-strong);
 }
+
+/* Case-Study mobil */
+@media (max-width: 480px) {
+  .case-study {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .case-study dd {
+    margin-bottom: 0.6rem;
+  }
+}
