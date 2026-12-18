@@ -1826,3 +1826,11 @@ html {
   scrollbar-color: #334155 var(--bg);
   scrollbar-width: thin;
 }
+
+/* Hero-Name mit Gradient */
+.main-content h1 {
+  background: linear-gradient(90deg, #fff 30%, #93c5fd 70%, #c4b5fd);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
