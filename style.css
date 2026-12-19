@@ -635,3 +635,309 @@ main > section {
     min-height: 0;
   }
 }
+
+/* ---------- 6. Projekte: horizontal beim Scrollen ---------- */
+.projects {
+  position: relative;
+  border-top: 1px solid var(--line);
+}
+
+.projects-pin {
+  position: sticky;
+  top: var(--header-h);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.6rem;
+  height: calc(100svh - var(--header-h));
+  padding-block: 1.5rem;
+  overflow: hidden;
+}
+
+.projects-head {
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.projects-head .eyebrow {
+  margin-bottom: 1rem;
+}
+
+.projects-headline {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.projects-headline .section-title {
+  max-width: none;
+}
+
+.projects-meter {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-soft);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+}
+
+.projects-meter .bar {
+  position: relative;
+  width: 120px;
+  height: 2px;
+  background: var(--line-strong);
+}
+
+.projects-meter .bar i {
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  transform: scaleX(var(--p, 0));
+  transform-origin: left;
+}
+
+.skip-projects {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.skip-projects:hover {
+  color: var(--accent);
+}
+
+.projects-track {
+  display: flex;
+  gap: 1.5rem;
+  padding-inline: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)));
+  will-change: transform;
+}
+
+.p-card {
+  display: flex;
+  flex: 0 0 clamp(300px, 44vw, 600px);
+  flex-direction: column;
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.p-card.is-client {
+  border-top-color: var(--accent);
+}
+
+.p-visual {
+  aspect-ratio: 16 / 8.5;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.p-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.p-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.1rem 1.3rem 1.3rem;
+}
+
+.p-kind {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.p-card.is-client .p-kind {
+  color: var(--accent);
+}
+
+.p-body h3 {
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+}
+
+.p-sum {
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.p-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.p-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: auto;
+  padding-top: 0.4rem;
+}
+
+.p-more {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.p-more:hover,
+.p-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.p-link {
+  color: var(--text-soft);
+  font-size: 0.92rem;
+}
+
+/* ohne Scroll-Effekt: Karten untereinander */
+@media (max-width: 900px), (prefers-reduced-motion: reduce) {
+  .projects-pin {
+    position: static;
+    height: auto;
+    padding-block: clamp(4rem, 9vw, 7rem) 2rem;
+    overflow: visible;
+  }
+
+  .projects-meter,
+  .skip-projects {
+    display: none;
+  }
+
+  .projects-track {
+    flex-direction: column;
+    padding-inline: var(--pad);
+    transform: none !important;
+  }
+
+  .p-card {
+    flex-basis: auto;
+  }
+}
+
+/* Detailfenster */
+.dialog {
+  width: min(740px, calc(100vw - 2rem));
+  max-height: calc(100svh - 2rem);
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  overflow: auto;
+}
+
+.dialog::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.dialog-head {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.3rem 1.5rem 1rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.dialog-head h3 {
+  font-size: 1.6rem;
+}
+
+.dialog-close {
+  flex-shrink: 0;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-soft);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.dialog-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.dialog-body {
+  padding: 1.3rem 1.5rem 1.6rem;
+}
+
+.dialog .facts,
+.dialog .story {
+  margin: 0 0 1.4rem;
+}
+
+.dialog .facts div,
+.dialog .story div {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.dialog dt {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding-top: 0.2rem;
+}
+
+.dialog dd {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.dialog .story dt {
+  color: var(--accent);
+}
+
+.dialog-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+@media (max-width: 560px) {
+  .dialog .facts div,
+  .dialog .story div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
