@@ -42,40 +42,27 @@
 
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-  <header>
-    <a href="#home">
-      <img src="img/logo.png" alt="Home" />
-    </a>
-
-    <button id="nav-toggle" class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
-      <span class="dot"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-    </button>
-
+  <header class="site-header">
+    <a href="#home" class="brand">Damien Blaumüller</a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav"><i></i><i></i><i></i></button>
     <div id="main-nav" class="nav-panel">
       <nav aria-label="Hauptnavigation">
-        <a href="#about">Über mich</a>
         <a href="#projects">Projekte</a>
-        <a href="#technologien">Skills</a>
-        <a href="#werdegang">Lebenslauf</a>
+        <a href="#about">Über mich</a>
+        <a href="#skills">Können</a>
+        <a href="#werdegang">Werdegang</a>
         <a href="#contact">Kontakt</a>
       </nav>
-
-      <div>
-
-        <div class="header-social">
-          <a href="https://github.com/Damien159" target="_blank">
-            <img src="svg/github-142-svgrepo-com.svg" alt="GitHub" />
-          </a>
-
-          <a href="https://www.linkedin.com/in/damien-blaum%C3%BCller-07b9423bb/" target="_blank">
-            <img src="svg/linkedin-svgrepo-com.svg" alt="LinkedIn" />
-          </a>
-        </div>
-      </div>
     </div>
   </header>
+  <nav class="rail" aria-label="Abschnitte">
+    <a href="#home"><span>Start</span></a>
+    <a href="#projects"><span>Projekte</span></a>
+    <a href="#about"><span>Über mich</span></a>
+    <a href="#skills"><span>Können</span></a>
+    <a href="#werdegang"><span>Werdegang</span></a>
+    <a href="#contact"><span>Kontakt</span></a>
+  </nav>
   <main id="inhalt">
     <section id="home">
       <div class="hero-left">
