@@ -1,0 +1,3 @@
+Schriften auf dieser Seite, lizenziert unter der SIL Open Font License 1.1:
+- IBM Plex Sans und IBM Plex Mono, IBM Corp.
+Lizenztext: https://openfontlicense.org
