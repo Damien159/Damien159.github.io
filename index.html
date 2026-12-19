@@ -64,474 +64,225 @@
     <a href="#contact"><span>Kontakt</span></a>
   </nav>
   <main id="inhalt">
-    <section id="home">
-      <div class="hero-left">
-        <p class="hero-badge">Offen für Junior-Stellen in Wien und Niederösterreich</p>
-        <div class="main-content">
-          <p>Hallo, ich bin</p>
-          <h1>Damien Blaumüller</h1>
-          <h2>Junior Full-Stack Developer</h2>
-          <p>Ich entwickle Full-Stack-Webanwendungen mit C#, ASP.NET Core und Laravel und achte auf eine saubere Struktur.</p>
+    <section id="home" class="wrap hero">
+      <div class="hero-main">
+        <p class="hero-kicker">Junior Full-Stack Developer · Wien</p>
+        <h1>Damien Blaumüller</h1>
+        <p class="hero-roles">C#/.NET · Laravel · Blazor</p>
+        <p class="hero-lead">Ich entwickle Webanwendungen mit C#/.NET und Laravel, von der Datenbank bis zur Oberfläche. Nach meiner Lehre als Applikationsentwickler suche ich eine Stelle als Junior Entwickler in Wien oder Niederösterreich. Wenn etwas nicht läuft, bleibe ich dran, bis es sauber läuft.</p>
+        <p class="hero-status"><span class="led" aria-hidden="true"></span>Verfügbar ab sofort · Vollzeit · Wien und Niederösterreich</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Projekte ansehen</a>
+          <a class="btn" href="#contact">Kontakt aufnehmen</a>
         </div>
-
-        <div class="hero-buttons">
-          <a href="#projects">Projekte ansehen</a>
-          
-          <a href="#contact">
-            <img src="svg/mail-svgrepo-com.svg" alt="" />
-            Kontakt aufnehmen
-          </a>
-        </div>
-        <p class="hero-contact">Oder direkt per E-Mail: <a href="mailto:damienblaumuller@gmail.com">damienblaumuller@gmail.com</a></p>
+        <p class="hero-contact">E-Mail: <a href="mailto:damienblaumuller@gmail.com">damienblaumuller@gmail.com</a></p>
       </div>
 
-      <div class="main-image">
-        <img src="img\PortfolioatWork.jpeg" alt="Damien Blaumüller an seinem Arbeitsplatz (KI-generiertes Bild)" />
-      </div>
+      <aside class="datasheet" aria-labelledby="ds-title">
+        <h2 id="ds-title">Auf einen Blick</h2>
+        <dl>
+          <div class="row"><dt>Ausbildung</dt><dd>Lehrabschluss mit gutem Erfolg<small>Applikationsentwicklung, ibis acam und BS Evita</small></dd></div>
+          <div class="row"><dt>Kundenprojekt</dt><dd>KOST Wien<small>Kompetenzblätter, bis heute im Einsatz</small></dd></div>
+          <div class="row"><dt>Tests</dt><dd>Über 100 Unit-Tests<small>bei Chess, mit xUnit</small></dd></div>
+          <div class="row"><dt>Rettungsdienst</dt><dd>Über 300 Einsätze<small>Zivildienst, heute ehrenamtlich beim Roten Kreuz</small></dd></div>
+        </dl>
+      </aside>
     </section>
 
-    <section id="about">
-      <div class="about-title">
-        <h2>Über mich</h2>
-      </div>
-
-      <div class="about-container">
-        <div class="about-left">
-          <div class="profile-card">
-            <div class="profile-image">
-              <img src="img/damien.webp" alt="Porträtfoto von Damien Blaumüller" width="480" height="480" loading="lazy" decoding="async" />
-            </div>
-            <div class="profile-header">
-              <h3>Damien Blaumüller</h3>
-              <span>Junior Full-Stack Developer</span>
-            </div>
-            <p class="profile-description">
-              Ich bin Junior Full-Stack Developer aus Wien und baue gerne Webanwendungen. Mir ist wichtig, dass der
-              Code nachvollziehbar bleibt und die Anwendung ohne unnötigen Schnickschnack funktioniert.
-            </p>
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <div class="projects-pin">
+        <div class="projects-head">
+          <p class="eyebrow"><b>01</b> Projekte</p>
+          <div class="projects-headline">
+            <h2 class="section-title" id="projects-title">Was ich gebaut habe.</h2>
+            <div class="projects-meter" aria-hidden="true"><span class="count">01 / 04</span><span class="bar"><i></i></span></div>
           </div>
+          <a class="skip-projects" href="#about">Projekte überspringen ↓</a>
         </div>
-
-        <div class="about-right">
-          <div class="infocard" data-color="blue">
-            <div class="info-icon" style="--icon-url: url('svg/location-outline.svg')"><span></span></div>
-            <p>Standort</p>
-            <h3>Wien, Österreich</h3>
-          </div>
-          <div class="infocard" data-color="violet">
-            <div class="info-icon" style="--icon-url: url('svg/graduation-cap-outline-svgrepo-com.svg')"><span></span></div>
-            <p>Ausbildung</p>
-            <h3>Lehrabschluss Applikationsentwicklung</h3>
-          </div>
-          <div class="infocard" data-color="cyan">
-            <div class="info-icon" style="--icon-url: url('svg/travel-expenses-svgrepo-com.svg')"><span></span></div>
-            <p>Schwerpunkt</p>
-            <h3>C#, Blazor, Laravel</h3>
-          </div>
-          <div class="infocard" data-color="green">
-            <div class="info-icon" style="--icon-url: url('svg/thunder-svgrepo-com.svg')"><span></span></div>
-            <p>Verfügbarkeit</p>
-            <h3>Sofort</h3>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <div class="section-title">
-        <h2>Meine Projekte</h2>
-      </div>
-
-      <div class="project-container">
-        <article class="project-card">
-          <div class="project-image">
-            <img src="img/chess.png" alt="Screenshot: Schachplattform" loading="lazy" decoding="async" />
-            <div class="project-links">
-              <a href="https://github.com/Damien159/Chess" target="_blank" rel="noopener" aria-label="Schachplattform auf GitHub"><img src="svg/github-142-svgrepo-com.svg" alt="" /></a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>Schachplattform</h3>
-            <p>Schach im Browser mit allen Regeln, Computergegner in drei Stärken, Benutzerkonten und gespeicherten Partien zum Nachspielen. Ein Lernprojekt, bei dem ich Claude als Hilfe genutzt habe.</p>
-            <dl class="case-study">
-              <dt>Problem</dt>
-              <dd>Schachregeln hängen eng zusammen. Eine Änderung an der Schach-Prüfung kann Rochade oder Matt kaputtmachen, ohne dass ich es sofort merke.</dd>
-              <dt>Entscheidung</dt>
-              <dd>Ich habe die Spiellogik getrennt von Blazor und Datenbank gebaut und mit xUnit-Tests abgesichert. Gespeicherte Partien spiele ich Zug für Zug nach, statt Stellungen zu speichern.</dd>
-              <dt>Ergebnis</dt>
-              <dd>Über 100 Unit-Tests prüfen Zugregeln, Sonderzüge, Spielende und Computergegner in wenigen Sekunden.</dd>
-            </dl>
-            <div class="project-tags">
-              <span class="tag">Blazor</span>
-              <span class="tag">C#</span>
-              <span class="tag">ASP.NET Core Identity</span>
-              <span class="tag">EF Core</span>
-              <span class="tag">SQL Server</span>
-              <span class="tag">Tailwind CSS</span>
-              <span class="tag">xUnit</span>
-            </div>
-          </div>
-        </article>
-        <article class="project-card">
-          <div class="project-image">
-            <img src="img/JobtrackerLogin.png" alt="Screenshot: JobTracker" loading="lazy" decoding="async" />
-            <div class="project-links">
-              <a href="https://github.com/Damien159/JobTracker" target="_blank" rel="noopener" aria-label="JobTracker auf GitHub"><img src="svg/github-142-svgrepo-com.svg" alt="" /></a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>JobTracker</h3>
-            <p>Web-App zur Verwaltung von Bewerbungen mit Dashboard, Status-Verlauf, Ansprechpartnern und Dokumenten-Upload.</p>
-            <dl class="case-study">
-              <dt>Problem</dt>
-              <dd>Bewerbungen, Ansprechpartner, Status und Unterlagen sollten an einem Ort stehen.</dd>
-              <dt>Entscheidung</dt>
-              <dd>Den Status speichere ich als Verlauf in einer eigenen Tabelle, der aktuelle Status ist der neueste Eintrag. Hochgeladene Unterlagen liegen privat und sind nur für den Besitzer abrufbar.</dd>
-              <dt>Ergebnis</dt>
-              <dd>Das Dashboard zeigt Kennzahlen und Charts. Eine GitHub-Pipeline führt bei jedem Push die Tests aus, Code-Stil (Pint) und Typen (PHPStan) prüfe ich zusätzlich.</dd>
-            </dl>
-            <div class="project-tags">
-              <span class="tag">PHP</span>
-              <span class="tag">Laravel</span>
-              <span class="tag">Livewire</span>
-              <span class="tag">Tailwind CSS</span>
-              <span class="tag">MySQL</span>
-              <span class="tag status">In Entwicklung</span>
-            </div>
-          </div>
-        </article>
-        <article class="project-card">
-          <div class="project-image">
-            <img src="img/bookforge.jpg" alt="Screenshot: BookForge" loading="lazy" decoding="async" />
-            <div class="project-links">
-              <a href="https://github.com/Damien159/BookForge" target="_blank" rel="noopener" aria-label="BookForge auf GitHub"><img src="svg/github-142-svgrepo-com.svg" alt="" /></a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>BookForge</h3>
-            <p>Demo-Buchshop mit Suche, Warenkorb, Merkliste, Checkout sowie hellem und dunklem Modus. Die Buchdaten kommen aus der Open-Library-API.</p>
-            <dl class="case-study">
-              <dt>Problem</dt>
-              <dd>Die Buchdaten kommen live aus der Open-Library-API und sollen den Shop nicht ausbremsen.</dd>
-              <dt>Entscheidung</dt>
-              <dd>Ich habe die Vanilla-JS-Version auf React mit Router und Context umgebaut. Seiten werden nachgeladen, Anfragen sind abbrechbar und Antworten kurz im sessionStorage gecacht.</dd>
-              <dt>Ergebnis</dt>
-              <dd>Der Shop lädt Inhalte beim Scrollen nach, bietet bei Ladefehlern einen Erneut-versuchen-Button und lässt sich per Tastatur und Screenreader bedienen.</dd>
-            </dl>
-            <div class="project-tags">
-              <span class="tag">React</span>
-              <span class="tag">React Router</span>
-              <span class="tag">Vite</span>
-              <span class="tag">Vitest</span>
-            </div>
-          </div>
-        </article>
-        <article class="project-card">
-          <div class="project-image">
-            <img src="img/Kompetenzblaetter.png" alt="Screenshot: Kompetenzblätter" loading="lazy" decoding="async" />
-            <div class="project-links">
-              <a href="https://www.kompetenzblaetter.at/" target="_blank" rel="noopener" aria-label="Kompetenzblätter öffnen">↗</a>
-            </div>
-          </div>
-          <div class="project-content">
+        <div class="projects-track">
+        <article class="p-card is-client">
+          <div class="p-visual"><img src="img/Kompetenzblaetter.png" alt="Screenshot von Kompetenzblätter" decoding="async" /></div>
+          <div class="p-body">
+            <p class="p-kind">Kundenprojekt · 2023–2024</p>
             <h3>Kompetenzblätter</h3>
-            <p>Scrum-Projekt im sechsköpfigen Team für KOST Wien: Aus PDF-Dateien wurde eine Webanwendung, die bis heute im Einsatz ist. Ich war für User Experience und Design verantwortlich und habe eng mit dem Kunden zusammengearbeitet, um seine Wünsche umzusetzen.</p>
-            <dl class="case-study">
-              <dt>Problem</dt>
-              <dd>Die Kompetenzblätter der KOST Wien gab es nur als PDF-Dateien.</dd>
-              <dt>Entscheidung</dt>
-              <dd>Ich war für User Experience und Design zuständig und habe die Wünsche des Kunden in Sprint-Reviews direkt abgeholt und umgesetzt.</dd>
-              <dt>Ergebnis</dt>
-              <dd>Die Webanwendung ist bis heute im Einsatz.</dd>
-            </dl>
-            <div class="project-tags">
-              <span class="tag">PHP</span>
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">Bootstrap</span>
-              <span class="tag">MySQL</span>
+            <p class="p-sum">Aus PDF-Dateien wurde eine Webanwendung für KOST Wien, gebaut im sechsköpfigen Scrum-Team.</p>
+            <ul class="p-tags"><li class="tag">PHP</li><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">Bootstrap</li><li class="tag">MySQL</li></ul>
+            <div class="p-actions">
+              <button type="button" class="p-more" data-dialog="dlg-kompetenz">Details ansehen</button>
+              <a class="p-link" href="https://www.kompetenzblaetter.at/" target="_blank" rel="noopener">Live ansehen ↗</a>
             </div>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section id="technologien">
-      <div class="section-title">
-        <h2>Meine Skills</h2>
-        <p>
-          Mein Technologiespektrum wächst kontinuierlich und bleibt immer auf
-          dem neuesten Stand.
-        </p>
-      </div>
-
-      <div class="technology-container">
-        <div class="technology-card">
-          <h3>Frontend</h3>
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/html-5-svgrepo-com.svg" alt="HTML" />
-                <p>HTML5</p>
-              </div>
-              <span>Fundierte Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress html"></div>
+        <article class="p-card">
+          <div class="p-visual"><img src="img/chess.png" alt="Screenshot von Schachplattform" decoding="async" /></div>
+          <div class="p-body">
+            <p class="p-kind">Eigenprojekt · Lernprojekt</p>
+            <h3>Schachplattform</h3>
+            <p class="p-sum">Schach im Browser mit allen Regeln, Computergegner in drei Stärken und gespeicherten Partien zum Nachspielen.</p>
+            <ul class="p-tags"><li class="tag">Blazor</li><li class="tag">C#</li><li class="tag">EF Core</li><li class="tag">SQL Server</li><li class="tag">xUnit</li></ul>
+            <div class="p-actions">
+              <button type="button" class="p-more" data-dialog="dlg-chess">Details ansehen</button>
+              <a class="p-link" href="https://github.com/Damien159/Chess" target="_blank" rel="noopener">Code auf GitHub ↗</a>
             </div>
           </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/css3-svgrepo-com.svg" alt="CSS" />
-                <p>CSS3</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress css"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/js-official-svgrepo-com.svg" alt="JavaScript" />
-                <p>JavaScript</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress javascript"></div>
+        </article>
+        <article class="p-card">
+          <div class="p-visual"><img src="img/JobtrackerLogin.png" alt="Screenshot von JobTracker" decoding="async" /></div>
+          <div class="p-body">
+            <p class="p-kind">Eigenprojekt · 2026 · in Entwicklung</p>
+            <h3>JobTracker</h3>
+            <p class="p-sum">Bewerbungen, Ansprechpartner und Unterlagen an einem Ort, mit Dashboard und Status-Verlauf.</p>
+            <ul class="p-tags"><li class="tag">PHP</li><li class="tag">Laravel</li><li class="tag">Livewire</li><li class="tag">Tailwind CSS</li><li class="tag">MySQL</li></ul>
+            <div class="p-actions">
+              <button type="button" class="p-more" data-dialog="dlg-jobtracker">Details ansehen</button>
+              <a class="p-link" href="https://github.com/Damien159/JobTracker" target="_blank" rel="noopener">Code auf GitHub ↗</a>
             </div>
           </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/tailwindcss-icon-svgrepo-com.svg" alt="Tailwind" />
-                <p>Tailwind</p>
-              </div>
-              <span>Grundkenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress tailwind"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/blazor-svgrepo-com.svg" alt="Blazor" />
-                <p>Blazor</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress blazor"></div>
+        </article>
+        <article class="p-card">
+          <div class="p-visual"><img src="img/bookforge.jpg" alt="Screenshot von BookForge" decoding="async" /></div>
+          <div class="p-body">
+            <p class="p-kind">Eigenprojekt · Demo-Shop</p>
+            <h3>BookForge</h3>
+            <p class="p-sum">Demo-Buchshop mit Suche, Warenkorb, Merkliste und Checkout auf Basis der Open-Library-API.</p>
+            <ul class="p-tags"><li class="tag">React</li><li class="tag">React Router</li><li class="tag">Vite</li><li class="tag">Vitest</li></ul>
+            <div class="p-actions">
+              <button type="button" class="p-more" data-dialog="dlg-bookforge">Details ansehen</button>
+              <a class="p-link" href="https://github.com/Damien159/BookForge" target="_blank" rel="noopener">Code auf GitHub ↗</a>
             </div>
           </div>
-        </div>
-        <div class="technology-card">
-          <h3>Backend</h3>
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/csharp-svgrepo-com.svg" alt="C#" />
-                <p>C#</p>
-              </div>
-              <span>Fundierte Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress csharp"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/php-svgrepo-com.svg" alt="PHP" />
-                <p>PHP</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress php"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/laravel-svgrepo-com.svg" alt="Laravel" />
-                <p>Laravel</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress laravel"></div>
-            </div>
-          </div>
-
-          
-        </div>
-        <div class="technology-card">
-          <h3>Datenbanken</h3>
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/microsoftsqlserver (1).svg" alt="" />
-                <p>SQL Server</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress sqlserver"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/mysql (1).svg" alt="MySQL" />
-                <p>MySQL</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress mysql"></div>
-            </div>
-          </div>
-        </div>
-        <div class="technology-card">
-          <h3>Tools & Workflow</h3>
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/github-142-svgrepo-com.svg" alt="GitHub" />
-                <p>GitHub</p>
-              </div>
-              <span>Gute Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress github"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/figma-svgrepo-com.svg" alt="Figma" />
-                <p>Figma</p>
-              </div>
-              <span>Grundkenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress figma"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/docker-icon-svgrepo-com.svg" alt="Docker" />
-                <p>Docker</p>
-              </div>
-              <span>Erste Erfahrungen</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress docker"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/visualstudio.svg" alt="VS" />
-                <img src="svg/vscode.svg" alt="VS Code" />
-              </div>
-              <span>Fundierte Kenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress vs"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <div>
-                <img src="svg/npm-svgrepo-com.svg" alt="npm" />
-                <p>npm</p>
-              </div>
-              <span>Grundkenntnisse</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress npm"></div>
-            </div>
-          </div>
-
-          
-        </div>
-      </div>
-    
-      <div class="skills-more">
-        <h3>Außerdem</h3>
-        <div class="tag-list">
-          <span class="tag">ASP.NET Core</span>
-          <span class="tag">Entity Framework Core</span>
-          <span class="tag">.NET MAUI</span>
-          <span class="tag">Livewire</span>
-          <span class="tag">Bootstrap</span>
-          <span class="tag">PostgreSQL</span>
-          <span class="tag">Git</span>
-          <span class="tag">SVN</span>
-          <span class="tag">Scrum</span>
-          <span class="tag">REST-API</span>
-          <span class="tag">Unit-Tests</span>
-          <span class="tag">Microsoft Office</span>
-          <span class="tag">Excel</span>
-        </div>
-        <h3>Im Selbststudium</h3>
-        <div class="tag-list">
-          <span class="tag">React Native</span>
+        </article>
         </div>
       </div>
     </section>
-
-    <section id="ki">
-      <div class="section-title">
-        <h2>Wie ich mit KI arbeite</h2>
-        <p>Ich nutze Claude Code und weitere KI-Tools regelmäßig und halte mich dabei an feste Regeln.</p>
+    <dialog class="dialog" id="dlg-kompetenz" aria-labelledby="dlg-kompetenz-title">
+      <div class="dialog-head">
+        <div>
+          <p class="p-kind">Kundenprojekt · 2023–2024</p>
+          <h3 id="dlg-kompetenz-title">Kompetenzblätter</h3>
+        </div>
+        <button type="button" class="dialog-close" data-close>Schließen</button>
       </div>
+      <div class="dialog-body">
+        <dl class="facts"><div><dt>Auftraggeber</dt><dd>KOST Wien</dd></div><div><dt>Rolle</dt><dd>User Experience und Design, direkter Kontakt mit dem Kunden</dd></div><div><dt>Team</dt><dd>Scrum-Team mit sechs Personen</dd></div><div><dt>Status</dt><dd>Bis heute im Einsatz</dd></div><div><dt>Technik</dt><dd>PHP, HTML, CSS, Bootstrap, MySQL</dd></div></dl>
+        <dl class="story"><div><dt>Problem</dt><dd>Die Kompetenzblätter der KOST Wien gab es nur als PDF-Dateien.</dd></div><div><dt>Entscheidung</dt><dd>Ich war für User Experience und Design zuständig und habe die Wünsche des Kunden in Sprint-Reviews direkt abgeholt und umgesetzt.</dd></div><div><dt>Ergebnis</dt><dd>Die Webanwendung ist bis heute im Einsatz.</dd></div></dl>
+        <div class="dialog-links">
+          <a class="btn btn-primary" href="https://www.kompetenzblaetter.at/" target="_blank" rel="noopener">Live ansehen ↗</a>
+          <button type="button" class="btn" data-close>Zurück</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog" id="dlg-chess" aria-labelledby="dlg-chess-title">
+      <div class="dialog-head">
+        <div>
+          <p class="p-kind">Eigenprojekt · Lernprojekt</p>
+          <h3 id="dlg-chess-title">Schachplattform</h3>
+        </div>
+        <button type="button" class="dialog-close" data-close>Schließen</button>
+      </div>
+      <div class="dialog-body">
+        <dl class="facts"><div><dt>Rolle</dt><dd>Eigenentwicklung, mit Claude als Hilfe gebaut</dd></div><div><dt>Status</dt><dd>Lernprojekt</dd></div><div><dt>Technik</dt><dd>Blazor, C#, ASP.NET Core Identity, Entity Framework Core, SQL Server, Tailwind CSS, xUnit</dd></div></dl>
+        <dl class="story"><div><dt>Problem</dt><dd>Schachregeln hängen eng zusammen. Eine Änderung an der Schach-Prüfung kann Rochade oder Matt kaputtmachen, ohne dass ich es sofort merke.</dd></div><div><dt>Entscheidung</dt><dd>Ich habe die Spiellogik getrennt von Blazor und Datenbank gebaut und mit xUnit-Tests abgesichert. Gespeicherte Partien spiele ich Zug für Zug nach, statt Stellungen zu speichern.</dd></div><div><dt>Ergebnis</dt><dd>Über 100 Unit-Tests prüfen Zugregeln, Sonderzüge, Spielende und Computergegner in wenigen Sekunden.</dd></div></dl>
+        <div class="dialog-links">
+          <a class="btn btn-primary" href="https://github.com/Damien159/Chess" target="_blank" rel="noopener">Code auf GitHub ↗</a>
+          <button type="button" class="btn" data-close>Zurück</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog" id="dlg-jobtracker" aria-labelledby="dlg-jobtracker-title">
+      <div class="dialog-head">
+        <div>
+          <p class="p-kind">Eigenprojekt · 2026 · in Entwicklung</p>
+          <h3 id="dlg-jobtracker-title">JobTracker</h3>
+        </div>
+        <button type="button" class="dialog-close" data-close>Schließen</button>
+      </div>
+      <div class="dialog-body">
+        <dl class="facts"><div><dt>Rolle</dt><dd>Eigenentwicklung</dd></div><div><dt>Status</dt><dd>In Entwicklung</dd></div><div><dt>Technik</dt><dd>PHP, Laravel, Livewire, Tailwind CSS, MySQL</dd></div></dl>
+        <dl class="story"><div><dt>Problem</dt><dd>Bewerbungen, Ansprechpartner, Status und Unterlagen sollten an einem Ort stehen.</dd></div><div><dt>Entscheidung</dt><dd>Den Status speichere ich als Verlauf in einer eigenen Tabelle, der aktuelle Status ist der neueste Eintrag. Hochgeladene Unterlagen liegen privat und sind nur für den Besitzer abrufbar.</dd></div><div><dt>Ergebnis</dt><dd>Das Dashboard zeigt Kennzahlen und Charts. Eine GitHub-Pipeline führt bei jedem Push die Tests aus, Code-Stil (Pint) und Typen (PHPStan) prüfe ich zusätzlich.</dd></div></dl>
+        <div class="dialog-links">
+          <a class="btn btn-primary" href="https://github.com/Damien159/JobTracker" target="_blank" rel="noopener">Code auf GitHub ↗</a>
+          <button type="button" class="btn" data-close>Zurück</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog" id="dlg-bookforge" aria-labelledby="dlg-bookforge-title">
+      <div class="dialog-head">
+        <div>
+          <p class="p-kind">Eigenprojekt · Demo-Shop</p>
+          <h3 id="dlg-bookforge-title">BookForge</h3>
+        </div>
+        <button type="button" class="dialog-close" data-close>Schließen</button>
+      </div>
+      <div class="dialog-body">
+        <dl class="facts"><div><dt>Rolle</dt><dd>Eigenentwicklung</dd></div><div><dt>Status</dt><dd>Demo-Shop, kein echter Verkauf</dd></div><div><dt>Technik</dt><dd>React, React Router, Vite, Vitest</dd></div></dl>
+        <dl class="story"><div><dt>Problem</dt><dd>Die Buchdaten kommen live aus der Open-Library-API und sollen den Shop nicht ausbremsen.</dd></div><div><dt>Entscheidung</dt><dd>Ich habe die Vanilla-JS-Version auf React mit Router und Context umgebaut. Seiten werden nachgeladen, Anfragen sind abbrechbar und Antworten kurz im sessionStorage gecacht.</dd></div><div><dt>Ergebnis</dt><dd>Der Shop lädt Inhalte beim Scrollen nach, bietet bei Ladefehlern einen Erneut-versuchen-Button und lässt sich per Tastatur und Screenreader bedienen.</dd></div></dl>
+        <div class="dialog-links">
+          <a class="btn btn-primary" href="https://github.com/Damien159/BookForge" target="_blank" rel="noopener">Code auf GitHub ↗</a>
+          <button type="button" class="btn" data-close>Zurück</button>
+        </div>
+      </div>
+    </dialog>
 
-      <ul class="ai-list">
-        <li>
-          <h3>Ich lese, bevor ich übernehme</h3>
-          <p>Ich übernehme keinen Code, den ich nicht erklären kann. Bei Unklarheiten frage ich nach, bis ich ihn verstehe.</p>
-        </li>
-        <li>
-          <h3>Ich teste selbst</h3>
-          <p>Ich spiele Ergebnisse von Hand durch und sichere Regeln mit Unit-Tests ab. Bei Chess habe ich die Tests geprüft, indem ich Regeln absichtlich kaputtgemacht habe.</p>
-        </li>
-        <li>
-          <h3>Ich arbeite in kleinen Schritten</h3>
-          <p>Jeder Schritt bekommt einen eigenen Git-Commit. So komme ich jederzeit zum letzten funktionierenden Stand zurück.</p>
-        </li>
-      </ul>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="about-photo">
+        <img src="img/ueber-mich.jpg" alt="Porträt von Damien Blaumüller" width="900" height="1350" decoding="async" />
+      </div>
+      <div class="about-text">
+        <p class="eyebrow"><b>02</b> Über mich</p>
+        <h2 id="about-title">Damien Blaumüller</h2>
+        <p class="about-roles">Software · Hardware · Rettungsdienst</p>
+        <p>Ich liebe IT, Software genauso wie Hardware. Ich entwickle Webanwendungen, konfiguriere und setze PCs auf und bleibe an einem Problem gern länger dran, bis es sauber gelöst ist. Meine Arbeit nehme ich sehr ernst.</p>
+        <p>Im Rettungsdienst habe ich gelernt, unter Druck ruhig zu bleiben und klar zu kommunizieren. Das nehme ich in jedes Team und in jedes Kundengespräch mit.</p>
 
-      <p class="ai-note">
-        Die KI kann sich irren und führt Code nicht auf meinem Rechner aus. Ob etwas funktioniert, finde ich beim Testen heraus.
-        Mehr dazu in der <a href="https://github.com/Damien159/Chess#wie-ich-mit-der-ki-gearbeitet-habe" target="_blank" rel="noopener">README von Chess</a>.
-      </p>
+        <h3>Wie ich arbeite</h3>
+        <p>Ich arbeite mit Scrum und Git, spreche früh und direkt mit dem Kunden und teste, was ich baue. Claude Code und andere KI-Tools nutze ich regelmäßig, mit festen Regeln:</p>
+        <ul class="rules">
+          <li>Ich lese, bevor ich übernehme. <span>Code, den ich nicht erklären kann, kommt nicht ins Projekt.</span></li>
+          <li>Ich teste selbst. <span>Regeln sichere ich mit Unit-Tests ab.</span></li>
+          <li>Ich arbeite in kleinen Schritten. <span>Jeder Schritt bekommt einen eigenen Git-Commit.</span></li>
+        </ul>
+        <p>Mehr dazu in der <a class="inline" href="https://github.com/Damien159/Chess#wie-ich-mit-der-ki-gearbeitet-habe" target="_blank" rel="noopener">README von Chess</a>.</p>
+
+        <h3>Abseits des Schreibtischs</h3>
+        <p>Lesen · Sport (Gym, Laufen, Kraftsport) · Software entwickeln · PCs konfigurieren und aufsetzen. Ehrenamtlich bin ich Sanitäter beim Roten Kreuz.</p>
+      </div>
     </section>
 
-    <section id="werdegang">
-      <div class="section-title">
-        <h2>Erfahrung &amp; Ausbildung</h2>
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <p class="eyebrow"><b>03</b> Können</p>
+        <h2 class="section-title" id="skills-title">Womit ich arbeite.</h2>
+        <table class="skills-table">
+          <caption>Technologien und wo ich sie eingesetzt habe</caption>
+          <thead><tr><th scope="col">Bereich</th><th scope="col">Technologien</th><th scope="col">Eingesetzt in</th></tr></thead>
+          <tbody>
+          <tr class="group-start"><th scope="row">Backend</th><td>C#, ASP.NET Core, Entity Framework Core</td><td>Chess, Ticketsystem (Prüfungsprojekt)</td></tr>
+          <tr class="continued"><th scope="row">Backend</th><td>PHP, Laravel, Livewire</td><td>JobTracker, Kompetenzblätter, Echtzeit-Mikroblogging</td></tr>
+          <tr class="group-start"><th scope="row">Frontend</th><td>Blazor</td><td>Chess, Ticketsystem</td></tr>
+          <tr class="continued"><th scope="row">Frontend</th><td>HTML, CSS, JavaScript</td><td>Alle Webprojekte</td></tr>
+          <tr class="continued"><th scope="row">Frontend</th><td>Tailwind CSS, Bootstrap</td><td>Chess, JobTracker, Kompetenzblätter</td></tr>
+          <tr class="continued"><th scope="row">Frontend</th><td>React</td><td>BookForge</td></tr>
+          <tr class="group-start"><th scope="row">Datenbanken</th><td>SQL Server</td><td>Chess, Ticketsystem</td></tr>
+          <tr class="continued"><th scope="row">Datenbanken</th><td>MySQL</td><td>JobTracker, Kompetenzblätter</td></tr>
+          <tr class="group-start"><th scope="row">Methodik und Tools</th><td>Git, GitHub, SVN</td><td>Git in allen Projekten, SVN in der Lehre</td></tr>
+          <tr class="continued"><th scope="row">Methodik und Tools</th><td>Scrum</td><td>Kompetenzblätter, Sprint-Reviews mit dem Kunden</td></tr>
+          <tr class="continued"><th scope="row">Methodik und Tools</th><td>Unit-Tests, xUnit</td><td>Chess, REST-API-Tests in der Lehre</td></tr>
+          <tr class="continued"><th scope="row">Methodik und Tools</th><td>Docker</td><td>Erste Erfahrungen</td></tr>
+          <tr class="group-start"><th scope="row">Hardware und Systeme</th><td>PC-Hardware: Bau, Aufrüstung, Konfiguration</td><td>Dutzende PCs</td></tr>
+          <tr class="continued"><th scope="row">Hardware und Systeme</th><td>Microsoft Office, Excel</td><td>Sicher im Alltag</td></tr>
+          <tr class="group-start"><th scope="row">Weitere</th><td>.NET MAUI</td><td>Kenntnisse vorhanden</td></tr>
+          <tr class="continued"><th scope="row">Weitere</th><td>React Native</td><td>Im Selbststudium</td></tr>
+          </tbody>
+        </table>
       </div>
+    </section>
 
-      <ol class="timeline">
+    <section id="werdegang" aria-labelledby="werdegang-title">
+      <div class="wrap">
+        <p class="eyebrow"><b>04</b> Werdegang</p>
+        <h2 class="section-title" id="werdegang-title">Erfahrung und Ausbildung.</h2>
+        <ol class="timeline">
         <li class="timeline-item" data-color="green">
           <div class="timeline-icon">
             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -618,15 +369,22 @@
           </div>
         </li>
       </ol>
+      </div>
     </section>
 
-    <section id="contact">
-      <div class="section-title">
-        <h2>Lass uns reden</h2>
-        <p>Ich freue mich über Jobangebote, spannende Projekte oder ein Kennenlernen.</p>
-      </div>
-
-      <div class="contact-container">
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact">
+        <div class="contact-intro">
+          <p class="eyebrow"><b>05</b> Kontakt</p>
+          <h2 class="section-title" id="contact-title">Ob Stelle oder Projekt: schreib mir.</h2>
+          <p>Erzähl mir kurz, worum es geht. Ich melde mich so schnell wie möglich bei dir.</p>
+          <a class="mail-big" href="mailto:damienblaumuller@gmail.com">damienblaumuller@gmail.com</a>
+          <ul class="contact-lines">
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/damien-blaum%C3%BCller-07b9423bb/" target="_blank" rel="noopener">Damien Blaumüller</a></li>
+            <li><span>GitHub</span><a href="https://github.com/Damien159" target="_blank" rel="noopener">github.com/Damien159</a></li>
+            <li><span>Standort</span><address>Wien, Österreich</address></li>
+          </ul>
+        </div>
         <form class="contact-form" action="https://formspree.io/f/xqerknor" method="POST">
           <div class="form-group">
             <label for="name">Name</label>
@@ -645,39 +403,6 @@
           <p class="form-status" role="status" aria-live="polite" hidden></p>
           <p class="form-note">Deine Angaben werden über Formspree übermittelt. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
         </form>
-
-        <div class="contact-info">
-          <ul class="contact-links">
-            <li class="contact-link-item" data-color="white">
-              <div class="contact-icon"><img src="svg/github-142-svgrepo-com.svg" alt="" /></div>
-              <div>
-                <p>GitHub</p>
-                <a href="https://github.com/Damien159" target="_blank" rel="noopener">github.com/Damien159</a>
-              </div>
-            </li>
-            <li class="contact-link-item" data-color="linkedin">
-              <div class="contact-icon"><img src="svg/linkedin-svgrepo-com.svg" alt="" /></div>
-              <div>
-                <p>LinkedIn</p>
-                <a href="https://www.linkedin.com/in/damien-blaum%C3%BCller-07b9423bb/" target="_blank" rel="noopener">Damien Blaumüller</a>
-              </div>
-            </li>
-            <li class="contact-link-item" data-color="violet">
-              <div class="contact-icon"><img src="svg/mail-svgrepo-com.svg" alt="" /></div>
-              <div>
-                <p>E-Mail</p>
-                <a href="mailto:damienblaumuller@gmail.com">damienblaumuller@gmail.com</a>
-              </div>
-            </li>
-            <li class="contact-link-item" data-color="green">
-              <div class="contact-icon"><img src="svg/location-1-svgrepo-com.svg" alt="" /></div>
-              <div>
-                <p>Standort</p>
-                <address>Wien, Österreich</address>
-              </div>
-            </li>
-          </ul>
-        </div>
       </div>
     </section>
   </main>
